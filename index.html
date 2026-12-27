@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#18243a">
+<title>For Remon ♡</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap');
+:root{--night:#18243a;--deep:#101a2c;--snow:#fffaf4;--pink:#f4b7c9;--gold:#f5d99a;--mint:#b9d9cb}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:'Cairo',system-ui,sans-serif;color:var(--snow);background:radial-gradient(ellipse at 50% 0%,#34435b 0%,#202e45 38%,#101a2c 100%);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.55;background-image:radial-gradient(#fff 1px,transparent 1px),radial-gradient(#fff 1px,transparent 1px);background-size:83px 83px,127px 127px;background-position:0 0,34px 49px;animation:snow 18s linear infinite}
+@keyframes snow{to{background-position:0 320px,34px 369px}}
+.scene{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:34px 18px 90px;isolation:isolate}
+.village{position:fixed;bottom:0;left:0;right:0;height:150px;z-index:-1;pointer-events:none}
+.house{position:absolute;bottom:0;width:130px;height:85px;background:#34435b;border:2px solid #65738a;border-radius:8px 8px 0 0}
+.house:before{content:"";position:absolute;left:-12px;top:-38px;width:150px;height:65px;background:#e9c2c8;clip-path:polygon(50% 0,100% 100%,0 100%)}
+.house:after{content:"";position:absolute;left:48px;bottom:0;width:28px;height:43px;background:#b77e91;border-radius:14px 14px 0 0}
+.house.one{left:5%}.house.two{right:7%;transform:scale(.78);transform-origin:bottom}
+.window{position:absolute;top:25px;left:18px;width:22px;height:25px;background:#ffe5a9;box-shadow:0 0 18px #ffe5a9;border-radius:4px}
+.tree{position:absolute;bottom:0;width:0;height:0;border-left:42px solid transparent;border-right:42px solid transparent;border-bottom:120px solid #426d66}
+.tree:after{content:"";position:absolute;left:-3px;top:32px;width:6px;height:6px;border-radius:50%;background:#ffe6a5;box-shadow:-22px 29px #f4b7c9,22px 51px #ffe6a5,0 76px #f4b7c9}
+.tree.left{left:25%;transform:scale(.75)}.tree.right{right:25%;transform:scale(.9)}
+.panel{width:min(100%,620px);text-align:center;background:rgba(18,29,47,.76);border:1px solid rgba(255,255,255,.18);border-radius:30px;padding:34px 23px;box-shadow:0 24px 80px #080f1c88;backdrop-filter:blur(10px)}
+.kicker{color:var(--gold);font-size:13px;letter-spacing:2px}
+h1{font-size:clamp(34px,8vw,54px);line-height:1.2;margin:12px 0;color:#fff4e8}
+.subtitle{color:#d8dce5;margin:0 auto 22px;line-height:1.9}
+.envelope-wrap{margin:28px auto 24px;width:190px;height:140px;position:relative;perspective:700px}
+.envelope{position:absolute;inset:22px 5px 0;background:#efb5c8;border-radius:8px;box-shadow:0 12px 28px #080f1c66;overflow:visible}
+.envelope:before{content:"";position:absolute;inset:0;background:#f7cbd7;clip-path:polygon(0 0,50% 58%,100% 0);z-index:3;transform-origin:top;transition:transform .8s}
+.envelope:after{content:"";position:absolute;inset:0;background:#e9a5bc;clip-path:polygon(0 100%,0 0,50% 58%,100% 0,100% 100%);z-index:2}
+.letter{position:absolute;z-index:1;left:18px;right:18px;top:4px;height:105px;background:#fffaf4;border-radius:5px;transition:transform .8s;display:flex;align-items:center;justify-content:center;color:#b66f88;font-size:24px}
+.seal{position:absolute;z-index:4;left:calc(50% - 17px);top:65px;width:34px;height:34px;border-radius:50%;background:#bd718e;color:white;display:grid;place-items:center}
+.opened .envelope:before{transform:rotateX(180deg);z-index:0}.opened .letter{transform:translateY(-82px)}
+button{font:700 16px 'Cairo',sans-serif;border:0;border-radius:999px;padding:13px 30px;background:linear-gradient(135deg,#f5c4d2,#e99db6);color:#392638;box-shadow:0 8px 25px #e99db633;cursor:pointer}
+button:disabled{opacity:.5;cursor:default}
+.countdown{font-size:14px;color:#f4dca9;margin-top:15px;min-height:28px}
+.message{display:none;text-align:right;background:#fffaf4;color:#4a3943;border-radius:22px;padding:24px 20px;margin-top:24px;line-height:2.05;white-space:pre-line;box-shadow:inset 0 0 0 1px #efd9df}
+.message.show{display:block;animation:rise .8s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+.footer{position:fixed;bottom:12px;left:0;right:0;text-align:center;color:#c5cbd5;font-size:11px;opacity:.8}
+.hidden{display:none!important}
+@media(max-width:420px){.panel{padding:28px 17px}.message{padding:20px 16px;font-size:14px}}
+</style>
+</head>
+<body>
+<main class="scene">
+  <section class="panel">
+    <div class="kicker">A LITTLE NEW YEAR SURPRISE ✦</div>
+    <h1>For Remon ♡</h1>
+    <p class="subtitle">A tiny envelope, with a whole lot of memories inside…</p>
+    <div class="envelope-wrap" id="envelopeWrap" aria-label="Pink envelope">
+      <div class="envelope"><div class="letter">♡</div><div class="seal">♥</div></div>
+    </div>
+    <div id="waiting">
+      <p class="subtitle">Your letter is waiting for the New Year.</p>
+      <div class="countdown" id="countdown">بتتحضر المفاجأة…</div>
+      <button id="openBtn" class="hidden">Open It ♡</button>
+    </div>
+    <article class="message" id="message">ريمو الامريكاني🤞🏻🤭
+لسه فاكره الميمورز الشيت الي من ساعه ما عرفتك واحنا مبنعملش غيرها🫰🏻
+في حاجات كتير اوي بجد مش نسياها و بجد انت شخص عسول جدا و مهما عدا من الوقت ومتكلمناش انت عارف 
+معزتك عندي قد ايه بجد 🤍
+وبالذات انك انسان لويال اوي اوي يعني وقرفتني بس نقول ايه بقا😂♥️
+بس بجد بتمنالك السنه الجديده تكون سنه احلا من الي قبلها و تكون حققت كل الي بتتمناه وتحقق فيها كل الي بتتمناه وتفضل مع الناس الي بتحبهم وبيحبوك 🤍🫂
+ونفضل صحاب واخوات لغايه ما اسافر روسيا كده 🤷🏻‍♀️😂</article>
+  </section>
+</main>
+<div class="village"><div class="house one"><i class="window"></i></div><div class="house two"><i class="window"></i></div><div class="tree left"></div><div class="tree right"></div></div>
+<div class="footer">made with ♡ · New Year 2027</div>
+<script>
+const btn=document.getElementById('openBtn'), count=document.getElementById('countdown');
+const target=Date.UTC(2026,11,31,22,0,0); // Jan 1, 2027 00:00 in Cairo (UTC+2)
+function cairoNowParts(){const p=new Intl.DateTimeFormat('en-CA',{timeZone:'Africa/Cairo',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',second:'2-digit',hourCycle:'h23'}).formatToParts(new Date());return Object.fromEntries(p.map(x=>[x.type,x.value]));}
+function update(){const p=cairoNowParts();const now=Date.UTC(+p.year,+p.month-1,+p.day,+p.hour,+p.minute,+p.second);const diff=target-now;if(diff<=0){count.textContent='The surprise is ready ♡';btn.classList.remove('hidden');return;}const d=Math.floor(diff/86400000),h=Math.floor(diff%86400000/3600000),m=Math.floor(diff%3600000/60000),s=Math.floor(diff%60000/1000);count.textContent=`${d} يوم · ${h} ساعة · ${m} دقيقة · ${s} ثانية`;btn.classList.add('hidden');}
+btn.addEventListener('click',()=>{document.getElementById('envelopeWrap').classList.add('opened');document.getElementById('message').classList.add('show');document.getElementById('waiting').classList.add('hidden');});
+update();setInterval(update,1000);
+</script>
+</body>
+</html>
